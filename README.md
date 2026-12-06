@@ -1,42 +1,93 @@
-# Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+# Ex. No. 4 - REVERSE ENGINEERING OF SPUR GEAR MECHANISM
 
-## AIM: 
-### To reverse engineering the product and prototyping the same in 3D printer.
+## DATE:06.12.2026
+
+## AIM:
+
+### To reverse engineer the spur gear mechanism and prototype the same using a 3D printer.
 
 ## REQUIREMENTS:
-### ●	CURA 4.0 Software
-### ●	 Autodesk Fusion 360
-### ●	 System - Windows 7 or higher, 1 GB RAM.
+
+### ● Ultimaker Cura 5.2 Software.
+### ● Autodesk Fusion 360.
+### ● 3D Printer.
+### ● Vernier Caliper.
+### ● System - Windows 7 or higher.
 
 ## PROCEDURE:
-### Step 1.:- Duplicate all the geometric features for the given object using vernier caliper, measuring tapes or any instruments provided
-### Step 2.:- Design the geometric features in 3D using auto desk fusion 360.
-### Step 3.:- Save the file and export as .stl
-### Step 4.:- Check all Electrical connections in the 3D printer.
-### Step 5.:- First we install the software related the 3D printer (idea maker, ultimaker etc.)In idea maker first open the software and click the open file option.
-### Step 6.:- Select the Pan option and select the extruder (left or right) for printing the design.
-### Step 7.:- Select the Move option for design print position in build tack plate and then after select the Rotate option for rotating the design easily printed and used low print material.
-### Step 8.:- select the Scale option for design scale according to build tack plate area and then
-### after click the start option and select printing option standard as shown in below figure.
-### Step 9.:- After completing the all setting then click the Slice option and export the file in gcode Format.
-### Step 10.:- After generate the gcode format then follow the these instruction 
-  ###   ●	Switch on the 3d printer.
-  ###   ●	Place your Pen drive in USB.
-  ###   ●	Clean your surface bed plate.
-  ###   ●	Load your filament into the required extruder as per the requirement.
-  ###   ●	Wait until the nozzle & bed plate comes into the required temperature.
-  ###   ●	Close the doors of the 3d printer.
-  ###   ●	Open the file from the USB storage and select the Print option.
 
-## Input:
+### Step 1:
+Measure all the geometric features of the given spur gear mechanism using a Vernier caliper, measuring tape or other measuring instruments.
 
-### Output:
+### Step 2:
+Design the geometric features of the spur gear mechanism in 3D using Autodesk Fusion 360.
 
+### Step 3:
+Create the large spur gear and small spur gear with appropriate teeth, central holes and dimensions. Design the supporting base and assemble the components.
 
-### Name:
-### Register Number:
+### Step 4:
+Save the designed model and export it in STL format.
+
+### Step 5:
+Check all electrical connections of the 3D printer. Open Ultimaker Cura 5.2 software and click the Open File option to import the STL model.
+
+### Step 6:
+Select the Move option and position the design properly on the build plate.
+
+### Step 7:
+Select the Rotate option to orient the design for easy printing and minimum material consumption.
+
+### Step 8:
+Select the Scale option to adjust the design according to the build plate area. Select the required printing profile and settings.
+
+### Step 9:
+After completing all the settings, click the Slice option and export the sliced file in G-code format.
+
+### Step 10:
+After generating the G-code file, follow these instructions:
+
+### ● Switch on the 3D printer.
+
+### ● Insert the USB drive containing the G-code file.
+
+### ● Clean the printer bed plate.
+
+### ● Load the filament into the required extruder.
+
+### ● Wait until the nozzle and bed plate reach the required temperature.
+
+### ● Open the G-code file from the USB storage and select the Print option.
+
+## INPUT:
+
+### Reference Image of Spur Gear Mechanism
+
+![Spur Gear Mechanism](images/gear_mechanism_reference.png)
+
+### Fusion 360 Design
+
+![Fusion 360 Model](images/fusion360_model.png)
+
+## OUTPUT:
+
+### 1. Spur Gear Mechanism in Cura
+
+![Gear Mechanism in Cura](images/cura_model.png)
+
+### 2. Sliced Model Preview
+
+![Sliced Model](images/cura_preview.png)
+
+## NAME:
+
+Ashwin Kumaran P
+
+## REGISTER NUMBER:
+
+26004251
 
 ## RESULT:
-###   Thus the given product is reverse engineered and prototyped using 3D Printer.
+
+### Thus, the given spur gear mechanism was reverse engineered and prototyped using a 3D printer.
+
