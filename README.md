@@ -63,21 +63,17 @@ After generating the G-code file, follow these instructions:
 
 ### Reference Image of Spur Gear Mechanism
 
-![Spur Gear Mechanism](images/gear_mechanism_reference.png)
+![Spur Gear Mechanism](ref.png)
 
 ### Fusion 360 Design
 
-![Fusion 360 Model](images/fusion360_model.png)
+![Fusion 360 Model](fusion.png)
 
 ## OUTPUT:
 
-### 1. Spur Gear Mechanism in Cura
+### 1. Sliced Model Preview
 
-![Gear Mechanism in Cura](images/cura_model.png)
-
-### 2. Sliced Model Preview
-
-![Sliced Model](images/cura_preview.png)
+![Sliced Model](final.png)
 
 ## NAME:
 
